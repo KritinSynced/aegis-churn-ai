@@ -1,5 +1,7 @@
 # 🛡️ Aegis Churn AI Suite
 
+👉 **[Live Demo: https://aegis-churn-ai.vercel.app](https://aegis-churn-ai.vercel.app/)**
+
 An enterprise-grade Customer Churn Prediction and Retention Strategic ROI sandboxing application. Built with a high-performance **Python FastAPI Machine Learning Backend** and a beautiful, modern **React + TypeScript + Vanilla CSS Frontend** featuring a premium Stripe/Linear-style HSL design system.
 
 Aegis uses a real **Scikit-Learn Random Forest Classifier** trained on synthetic customer logs to predict individual churn probabilities, analyze billing databases in bulk, and simulate the exact financial return (ROI) of company-wide retention campaigns.
