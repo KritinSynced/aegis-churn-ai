@@ -1,4 +1,4 @@
-# 🛡️ Aegis Churn AI Suite
+# Aegis Churn AI Suite
 
 👉 **[Live Demo: https://aegis-churn-ai.vercel.app](https://aegis-churn-ai.vercel.app/)**
 
@@ -8,7 +8,7 @@ Aegis uses a real **Scikit-Learn Random Forest Classifier** trained on synthetic
 
 ---
 
-## 🎨 Design System & Aesthetic Overview
+## Design System & Aesthetic Overview
 
 * **Space Navy Premium Aesthetic**: Sleek space navy dark mode (`#030712`) with glassmorphic cards (`#0B0F19`) and indigo/cyan glowing highlights.
 * **100% Legible Light Mode**: Zero contrast bugs, beautifully tuned borders (`#E2E8F0`), charcoal text (`#0F172A`), and dark steel descriptors.
@@ -16,7 +16,7 @@ Aegis uses a real **Scikit-Learn Random Forest Classifier** trained on synthetic
 
 ---
 
-## 🛡️ Core Features
+## Core Features
 
 * **Enterprise Command Center Dashboard**: Real-time aggregate KPIs (Average Churn Rate, MRR Exposure, and Database Health Index) featuring animated, glowing SVG sparklines.
 * **Single Customer Churn Profiler**: An interactive form utilizing a simulated multi-step pipeline (One-Hot categorical encoding, StandardScaler scaling) to output a dynamic radial SVG risk gauge, contributory risk drivers (amplifiers vs. stability anchors), and targeted retention playbooks.
@@ -27,7 +27,7 @@ Aegis uses a real **Scikit-Learn Random Forest Classifier** trained on synthetic
 
 ---
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 ### Backend
 * **FastAPI** & **Uvicorn** (Asynchronous, high-performance API server)
@@ -43,7 +43,7 @@ Aegis uses a real **Scikit-Learn Random Forest Classifier** trained on synthetic
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 customer-churn-predictor/
@@ -70,7 +70,7 @@ customer-churn-predictor/
 │       │   ├── PredictorForm.tsx    # Individual customer form & radial gauge
 │       │   ├── BatchPredictor.tsx   # Bulk CSV upload & filtered data grid
 │       │   ├── AnalyticsDashboard.tsx # Custom SVG analytics and importance charts
-│       │   └── RetentionSimulator.tsx # Policy switches & ROI ledger
+│       │   └── RetentionSimulator.tsx # Playbook toggles & ROI ledger
 │       └── utils/
 │           └── demoData.ts          # Mock CRM records and browser math engines
 └── README.md                        # Project documentation
@@ -78,29 +78,7 @@ customer-churn-predictor/
 
 ---
 
-## 🚀 Local Quickstart
-
-### 1. Run the Python Backend
-Navigate to the backend directory, install packages, and boot the server:
-```bash
-cd backend
-pip install -r requirements.txt
-python -m uvicorn main:app --reload --port 8000
-```
-> **Note**: The backend automatically trains a new ML model and serializes it to `model/churn_model.joblib` on the fly if the binary is missing.
-
-### 2. Run the React Frontend
-Open a separate terminal, navigate to the frontend directory, and launch the dev server:
-```bash
-cd frontend
-npm install
-npm run dev -- --port 3000
-```
-Open **[http://localhost:3000](http://localhost:3000)** in your browser!
-
----
-
-## ☁️ Cloud Deployment (Free Tiers)
+## Cloud Deployment (Free Tiers)
 
 ### 1. Backend on Render
 1. Create a **Web Service** on Render connected to your GitHub repository.
